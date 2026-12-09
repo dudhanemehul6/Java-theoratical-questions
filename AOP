@@ -13,3 +13,20 @@ Transaction management
 Security checks
 Performance monitoring
 Exception handling
+
+Componenets of AOP:
+
+1. Advice: Advice defined what needs to be executed and when needs to be executed.
+
+2. JoinPoint: JoinPoint is an point during program execution where aspect can be applied. JoinPOoint basically used to give information about method signature like whatever paramteres we are passing to method it will be accessed through joinPoint.
+
+3. PointCut: PointCut is the expression to define the method which needs to be intercepted.
+
+Different types of Advice.
+
+1. @After
+2. @before
+2. @Around
+3. @AFterThrowing
+4. @AfterReturning
+5. @beforeReturning
