@@ -113,7 +113,10 @@ Write program for movie booking system with managing threas.
 
 What is Reentrant Locks?
 
----> Reentrant locks are similar to Synchronized locks which are used to control the access of multiple threads to access same shared resources. But difference between both is , In case of Reentrant locks there is explicit locking means we explicitely lock and unlock the lock. But in case of synchronized lokcs there is implicit locks. Also in case of Reentrant locks, we can acquire multiple locks on same object multiple times. This is useful in case of recursion when one thread is calling to itslf again and again. Also it provides feature of Fair locking when this option is true, The thread which waiting for longer period to get lock will get lock first which avoids problem of starvation.
+---> Reentrant locks are similar to Synchronized locks which are used to control the access of multiple threads to access same shared resources. 
+But difference between both is , In case of Reentrant locks there is explicit locking means we explicitely lock and unlock the lock. 
+But in case of synchronized lokcs there is implicit locks. Also in case of Reentrant locks, we can acquire multiple locks on same object multiple times.
+This is useful in case of recursion when one thread is calling to itslf again and again. Also it provides feature of Fair locking when this option is true, The thread which waiting for longer period to get lock will get lock first which avoids problem of starvation.
 
 
 
